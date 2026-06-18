@@ -4,4 +4,4 @@ numpy
 plotly
 scikit-learn
 statsmodels
-tensorflow==2.19.0
+tensorflow
